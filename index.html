@@ -791,35 +791,110 @@ footer p {
   <p>Powered by CHIPXI TECHNOLOGY CO.</p>
 </footer>
 
-<script>
-document.getElementById("contactForm").addEventListener("submit", function(event) {
-  event.preventDefault();
 
-  const name = document.getElementById("visitorName").value.trim();
-  const email = document.getElementById("visitorEmail").value.trim();
-  const subject = document.getElementById("visitorSubject").value.trim();
-  const message = document.getElementById("visitorMessage").value.trim();
+<!-- CONTACT US -->
+<section class="contact" id="contact">
+  <div class="container">
 
-  if (!name || !email || !subject || !message) {
-    alert("Please complete all fields.");
-    return;
-  }
+    <div class="section-heading">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>Contact CHIPXI TECHNOLOGIES</h2>
+      <p>
+        Have a question, business enquiry or interested
+        in our software? We would love to hear from you.
+      </p>
+    </div>
 
-  const recipient = "chipxitechnologies21@gmail.com";
+    <div class="contact-layout">
 
-  const body =
-    "Name: " + name + "\n" +
-    "Email: " + email + "\n\n" +
-    "Message:\n" + message;
+      <div class="contact-info">
+        <h3>CHIPXI TECHNOLOGIES</h3>
 
-  const mailto =
-    "mailto:" + recipient +
-    "?subject=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
+        <p>
+          We welcome enquiries about software development,
+          digital solutions and CHIPXI LOGIPRO.
+        </p>
 
-  window.location.href = mailto;
-});
-</script>
+        <p><strong>Official Email</strong></p>
+        <p>
+          <a href="mailto:chipxitechnologies21@gmail.com">
+            chipxitechnologies21@gmail.com
+          </a>
+        </p>
+
+        <p><strong>Our First Development</strong></p>
+        <p>CHIPXI LOGIPRO – Warehouse and Logistics Software</p>
+      </div>
+
+      <form
+        class="contact-form"
+        action="https://formsubmit.co/chipxitechnologies21@gmail.com"
+        method="POST">
+
+        <h3>Send Us a Message</h3>
+
+        <input type="hidden" name="_subject"
+               value="New enquiry - CHIPXI TECHNOLOGIES">
+
+        <input type="hidden" name="_captcha" value="true">
+
+        <input type="hidden" name="_template" value="table">
+
+        <div class="form-group">
+          <label for="visitorName">Your Name</label>
+          <input
+            type="text"
+            id="visitorName"
+            name="name"
+            placeholder="Enter your name"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="visitorEmail">Your Email</label>
+          <input
+            type="email"
+            id="visitorEmail"
+            name="email"
+            placeholder="Enter your email address"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="visitorSubject">Subject</label>
+          <input
+            type="text"
+            id="visitorSubject"
+            name="subject"
+            placeholder="Enter subject"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="visitorMessage">Your Message</label>
+          <textarea
+            id="visitorMessage"
+            name="message"
+            placeholder="Write your message here..."
+            required></textarea>
+        </div>
+
+        <button class="btn" type="submit">
+          Submit Enquiry
+        </button>
+
+        <p class="form-note">
+          Your enquiry will be sent securely through our
+          form service. Please do not submit passwords
+          or confidential information.
+        </p>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
 
 </body>
 </html>
