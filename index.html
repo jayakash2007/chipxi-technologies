@@ -4,345 +4,669 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>CHIPXI TECHNOLOGIES | Official Website</title>
-<meta name="description" content="CHIPXI TECHNOLOGIES develops smarter software solutions and business technologies.">
+<meta name="description" content="CHIPXI TECHNOLOGIES develops practical software and digital solutions, including CHIPXI LOGIPRO warehouse and logistics management software.">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:#263445;background:#fff;line-height:1.7}
-header{background:#fff;padding:12px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #e5eaf0;box-shadow:0 2px 12px #00000008}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:#17365d;font-weight:800;font-size:19px}
-.brand img{width:65px;height:65px;object-fit:contain}
-nav{display:flex;gap:22px;flex-wrap:wrap}
-nav a{color:#34465a;text-decoration:none;font-size:14px;font-weight:600}
-nav a:hover{color:#087bb5}
-.hero{text-align:center;background:#f3f7fb;padding:105px 7%}
-.hero h1{font-size:clamp(36px,6vw,60px);color:#17365d;line-height:1.2}
-.hero h1 span{color:#087bb5}
-.tagline{font-weight:700;color:#17365d;letter-spacing:2px;margin:20px 0}
-.hero p{max-width:760px;margin:15px auto 25px;color:#596b7e;font-size:18px}
-.btn{display:inline-block;background:#173f68;color:white;text-decoration:none;padding:12px 25px;margin:7px;border-radius:5px;font-weight:600}
-.btn:hover{background:#087bb5}
-.btn-outline{background:white;color:#173f68;border:1px solid #173f68}
-section{padding:75px 8%}
-.heading{text-align:center;margin-bottom:38px}
-.heading h2{font-size:32px;color:#17365d}
-.heading p{color:#718096;margin-top:8px}
-.about{text-align:center}
-.about>p{max-width:850px;margin:auto;color:#596b7e}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;border:1px solid #e2e9f0;border-radius:9px;padding:27px;box-shadow:0 5px 18px #142d460d}
-.card h3{color:#087bb5;margin-bottom:12px}
-.card p{color:#687789}
-.light{background:#f7f9fc}
-.tagline-section{text-align:center;background:#f3f7fb}
-.tagline-section h2{color:#17365d;font-size:clamp(24px,4vw,38px)}
-.product{text-align:center}
-.product-logo{width:175px;height:150px;object-fit:contain;display:block;margin:0 auto 20px}
-.contact{text-align:center;background:#f7f9fc}
-.contact a{color:#087bb5;font-weight:700;text-decoration:none}
-footer{background:#17365d;color:#fff;text-align:center;padding:28px 15px;font-size:14px}
-footer p+p{margin-top:5px}
-@media(max-width:650px){
-header{justify-content:center}
-nav{justify-content:center;gap:14px}
-.hero{padding:75px 6%}
-section{padding:55px 6%}
-.brand{font-size:16px}
+:root {
+  --blue: #1266a5;
+  --dark: #14263a;
+  --muted: #64748b;
+  --line: #e5eaf0;
+  --light: #f5f8fb;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.98);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dark);
+  font-weight: 800;
+}
+
+.brand img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.brand-name small {
+  display: block;
+  color: var(--blue);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a {
+  color: #34475a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+/* COMMON SECTIONS */
+
+section {
+  padding: 80px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 38px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: clamp(27px, 4vw, 36px);
+  line-height: 1.25;
+  margin: 10px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  padding: 12px 23px;
+  border-radius: 6px;
+  background: var(--blue);
+  color: white;
+  font-weight: 700;
+  margin: 6px;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: #0b4f83;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: white;
+  border: 1px solid var(--blue);
+  color: var(--blue);
+}
+
+.btn-outline:hover {
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  padding: 110px 0;
+  text-align: center;
+  background: linear-gradient(180deg, white, #f1f7fc);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: 16px auto;
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 20px auto 25px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+/* ABOUT */
+
+.about-copy {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.tagline {
+  color: var(--blue);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 27px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(20,38,58,.04);
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(20,38,58,.08);
+}
+
+.card h3 {
+  color: var(--blue);
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* SERVICES */
+
+.services,
+.journey {
+  background: var(--light);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* COMPANY JOURNEY */
+
+.journey-date {
+  display: block;
+  color: var(--blue);
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.vision-box {
+  margin-top: 28px;
+  padding: 32px;
+  background: white;
+  border-left: 4px solid var(--blue);
+  border-radius: 10px;
+}
+
+.vision-box h3 {
+  margin-bottom: 10px;
+  color: var(--blue);
+}
+
+.vision-box p {
+  color: var(--muted);
+}
+
+/* LOGIPRO */
+
+.product {
+  text-align: center;
+}
+
+.product-logo {
+  display: block;
+  width: min(280px, 75%);
+  height: 190px;
+  object-fit: contain;
+  margin: 0 auto 25px;
+}
+
+.product-description {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--light);
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+
+.contact-details {
+  max-width: 600px;
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.contact-details p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.contact-details a {
+  color: var(--blue);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 30px 15px;
+  text-align: center;
+  background: #10253b;
+  color: #d8e2eb;
+  font-size: 13px;
+}
+
+footer strong {
+  color: white;
+}
+
+footer p {
+  margin-top: 5px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    padding: 12px 0;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px 17px;
+    padding-bottom: 8px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .vision-box {
+    padding: 23px;
+  }
 }
 </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
-<a class="brand" href="#home">
-<img src="chipxi_technologies_logo.jpg" alt="CHIPXI TECHNOLOGIES logo">
-<span>CHIPXI TECHNOLOGIES</span>
-</a>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#vision">Vision & Mission</a>
-<a href="#services">Services</a>
-<a href="#logipro">LOGIPRO</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="container header-inner">
+
+    <a class="brand" href="#home">
+      <img src="chipxi_technologies_logo.jpg"
+           alt="CHIPXI TECHNOLOGIES logo">
+
+      <span class="brand-name">
+        CHIPXI
+        <small>TECHNOLOGIES</small>
+      </span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#journey">Our Journey</a>
+      <a href="#logipro">LOGIPRO</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </div>
 </header>
 
 <main>
+
+<!-- HOME -->
 <section class="hero" id="home">
-<h1>Innovation for a<br><span>Brighter Future.</span></h1>
-<div class="tagline">SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</div>
-<p>Building practical software solutions and smarter digital experiences for modern businesses.</p>
-<a class="btn" href="#logipro">Explore CHIPXI LOGIPRO</a>
-<a class="btn btn-outline" href="#contact">Contact Us</a>
-</section>
-
-<section class="about" id="about">
-<div class="heading">
-<h2>About CHIPXI TECHNOLOGIES</h2>
-<p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
-</div>
-<p>
-CHIPXI TECHNOLOGIES focuses on software development, business
-technology and digital innovation. We aim to make technology
-practical, accessible and useful through solutions designed
-around real business needs.
-</p>
-</section>
-
-<section class="light" id="vision">
-<div class="heading">
-<h2>Our Vision & Mission</h2>
-<p>Technology with purpose and progress.</p>
-</div>
-<div class="grid">
-<div class="card">
-<h3>Our Vision</h3>
-<p>To contribute to a smarter digital future through useful,
-reliable and innovative technology solutions.</p>
-</div>
-<div class="card">
-<h3>Our Mission</h3>
-<p>To develop practical software and digital tools that
-help businesses improve their everyday operations.</p>
-</div>
-</div>
-</section>
-
-<section id="services">
-<div class="heading">
-<h2>Our Services</h2>
-<p>Technology built around business needs.</p>
-</div>
-<div class="grid">
-<div class="card">
-<h3>Software Solutions</h3>
-<p>Business-focused software and digital applications.</p>
-</div>
-<div class="card">
-<h3>Business Automation</h3>
-<p>Tools designed to simplify everyday workflows.</p>
-</div>
-<div class="card">
-<h3>Digital Innovation</h3>
-<p>Practical technology ideas and digital experiences.</p>
-</div>
-</div>
-</section>
-
-
-<section class="light" id="leadership">
-  <div class="heading">
-    <h2>Our Leadership</h2>
-    <p>Driving innovation through smarter technologies.</p>
-  </div>
-
-  <div class="card" style="max-width:650px;margin:auto;text-align:center;">
-    <h3 style="font-size:25px;color:#17365d;">Jayakash</h3>
-    <p style="font-weight:bold;color:#087bb5;">Founder</p>
-    <p style="margin-top:12px;">
-      Leading CHIPXI TECHNOLOGIES with a focus on
-      software development, digital innovation and
-      practical technology solutions.
-    </p>
-  </div>
-</section>
-<a href="#leadership">Leadership</a>
-<section class="light" id="why-us">
-  <div class="heading">
-    <h2>Why Choose CHIPXI TECHNOLOGIES?</h2>
-    <p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
-  </div>
-
-  <div class="grid">
-
-    <div class="card">
-      <h3>Practical Technology</h3>
-      <p>
-        We focus on developing useful technology solutions
-        designed around real business needs.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Digital Innovation</h3>
-      <p>
-        We explore smarter approaches to software,
-        automation and digital experiences.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Business Focus</h3>
-      <p>
-        Our goal is to support organized workflows
-        and efficient everyday business operations.
-      </p>
-    </div>
-
-  </div>
-</section>
-<a href="#why-us">Why Choose Us</a>
-  
-<section class="product light" id="logipro">
-<img class="product-logo" src="chipxi_logipro_logo.jpg" alt="CHIPXI LOGIPRO product logo">
-<div class="heading">
-<h2>CHIPXI LOGIPRO</h2>
-<p>Warehouse and Logistics Management Software</p>
-</div>
-<div class="grid">
-<div class="card"><h3>Inventory</h3><p>Manage stock records and inventory information.</p></div>
-<div class="card"><h3>Warehouse</h3><p>Organize containers, trucks, clients and operations.</p></div>
-<div class="card"><h3>Tracking</h3><p>View shipment and location information.</p></div>
-<div class="card"><h3>Reports</h3><p>Access operational information and business reports.</p></div>
-</div>
-<p style="margin-top:25px">
-<a class="btn" href="logipro.html">Explore Product Details</a>
-</p>
-</section>
-
-<section class="contact" id="contact">
-<div class="heading">
-<h2>Contact CHIPXI TECHNOLOGIES</h2>
-<p>For product information and business enquiries.</p>
-</div>
-  
-<section id="company-journey" class="company-journey">
   <div class="container">
+
+    <span class="eyebrow">Welcome to CHIPXI TECHNOLOGIES</span>
+
+    <h1>
+      Practical Technology.
+      <span>Smarter Business.</span>
+    </h1>
+
+    <p>
+      We develop practical software and digital solutions
+      designed to help businesses organize operations,
+      improve productivity and grow with technology.
+    </p>
+
+    <a class="btn" href="#logipro">Explore CHIPXI LOGIPRO</a>
+    <a class="btn btn-outline" href="#contact">Contact Us</a>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+
     <div class="section-heading">
-      <span class="eyebrow">OUR JOURNEY</span>
-      <h2>Building Technology for India's Future</h2>
+      <span class="eyebrow">Who We Are</span>
+      <h2>About CHIPXI TECHNOLOGIES</h2>
+      <p class="tagline">SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
+    </div>
+
+    <p class="about-copy">
+      CHIPXI TECHNOLOGIES is focused on software development,
+      practical digital solutions and technology innovation.
+      We aim to create useful applications that address
+      real-world business needs and support digital growth.
+
+      Our vision is to contribute to India's technology
+      development by building software and applications
+      with innovation, quality and purpose.
+    </p>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">What We Do</span>
+      <h2>Our Services</h2>
+      <p>Technology built around practical business needs.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Software Development</h3>
+        <p>
+          Business-focused software and applications
+          designed to support everyday operations.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Business Automation</h3>
+        <p>
+          Digital workflows that help simplify routine
+          activities and improve organization.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Digital Solutions</h3>
+        <p>
+          Practical technology solutions developed
+          to meet changing business requirements.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Technology Innovation</h3>
+        <p>
+          Exploring useful ideas and developing
+          technology for future growth.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY JOURNEY -->
+<section class="journey" id="journey">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">Our History</span>
+      <h2>The CHIPXI Journey</h2>
       <p>
-        From our establishment to our first software development,
-        our journey is driven by innovation, commitment and growth.
+        Our journey is built on ideas, development
+        and a commitment to technology.
       </p>
     </div>
 
-    <div class="journey-grid">
-      <article class="journey-card">
-        <span class="journey-year">JUNE 2023</span>
-        <h3>Company Established</h3>
+    <div class="grid">
+
+      <article class="card">
+        <span class="journey-date">JUNE 2023</span>
+        <h3>Established</h3>
         <p>
-          CHIPXI TECHNOLOGIES was established with a vision
-          to develop useful digital solutions and technology.
+          CHIPXI TECHNOLOGIES was established
+          with an aim to develop useful technology
+          and digital solutions.
         </p>
       </article>
 
-      <article class="journey-card">
-        <span class="journey-year">DECEMBER 2024</span>
-        <h3>Company Rebranding</h3>
+      <article class="card">
+        <span class="journey-date">DECEMBER 2024</span>
+        <h3>Rebranding</h3>
         <p>
-          The company was rebranded as part of its journey
-          towards a stronger technology identity.
+          The company was rebranded as part of
+          its journey towards a stronger
+          technology identity.
         </p>
       </article>
 
-      <article class="journey-card">
-        <span class="journey-year">FIRST DEVELOPMENT</span>
+      <article class="card">
+        <span class="journey-date">FIRST DEVELOPMENT</span>
         <h3>CHIPXI LOGIPRO</h3>
         <p>
-          Our first software development initiative,
-          designed to support warehouse and logistics operations.
+          CHIPXI LOGIPRO became our first
+          software development initiative,
+          focused on warehouse and logistics operations.
         </p>
       </article>
+
     </div>
 
-    <div class="journey-mission">
-      <h3>Our Vision: Make in India</h3>
+    <div class="vision-box">
+      <h3>Our Vision – Make in India</h3>
       <p>
-        Our aim is to build software and applications in India,
-        encourage homegrown innovation, support digital growth
-        and contribute to a stronger technology future for our country.
+        Our aim is to develop software and applications
+        in India, encourage homegrown innovation,
+        support digital growth and contribute to
+        our country's technology future.
       </p>
-      <strong>Designed with purpose. Developed in India. Built for growth.</strong>
     </div>
+
   </div>
 </section>
 
-<style>
-.company-journey {
-  padding: 75px 20px;
-  background: #f7f9fc;
-  color: #172b4d;
-}
-.company-journey .container {
-  max-width: 1100px;
-  margin: auto;
-}
-.company-journey .section-heading {
-  text-align: center;
-  max-width: 720px;
-  margin: 0 auto 40px;
-}
-.company-journey .eyebrow {
-  color: #1769aa;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-.company-journey h2 {
-  font-size: clamp(28px, 4vw, 38px);
-  margin: 12px 0;
-}
-.company-journey .section-heading p,
-.company-journey .journey-card p,
-.company-journey .journey-mission p {
-  color: #617087;
-  line-height: 1.8;
-}
-.company-journey .journey-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-.company-journey .journey-card {
-  background: #fff;
-  padding: 28px;
-  border: 1px solid #e5eaf1;
-  border-radius: 14px;
-  box-shadow: 0 8px 25px rgba(20, 45, 80, .05);
-}
-.company-journey .journey-year {
-  color: #1769aa;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-.company-journey .journey-card h3 {
-  margin: 14px 0 8px;
-  font-size: 21px;
-}
-.company-journey .journey-mission {
-  margin-top: 28px;
-  padding: 32px;
-  background: #fff;
-  border-left: 4px solid #1769aa;
-  border-radius: 10px;
-}
-.company-journey .journey-mission strong {
-  display: block;
-  margin-top: 16px;
-  color: #1769aa;
-}
-@media (max-width: 700px) {
-  .company-journey .journey-grid {
-    grid-template-columns: 1fr;
-  }
-  .company-journey .journey-mission {
-    padding: 22px;
-  }
-}
-</style>
-<p>Email: <a href="mailto:chipxitechnologies21@gmail.com">chipxitechnologies21@gmail.com</a></p>
+<!-- PRODUCT -->
+<section class="product" id="logipro">
+  <div class="container">
+
+    <img class="product-logo"
+         src="chipxi_logipro_logo.jpg"
+         alt="CHIPXI LOGIPRO logo">
+
+    <div class="section-heading">
+      <span class="eyebrow">Our First Development</span>
+      <h2>CHIPXI LOGIPRO</h2>
+      <p>Warehouse and Logistics Management Software</p>
+    </div>
+
+    <p class="product-description">
+      CHIPXI LOGIPRO is designed to help organize
+      warehouse and logistics operations through
+      inventory records, container management,
+      truck details, client information,
+      shipment tracking and business reports.
+    </p>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Inventory Management</h3>
+        <p>
+          Organize stock records, item information
+          and inventory details.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Warehouse Operations</h3>
+        <p>
+          Manage containers, trucks, clients
+          and warehouse activities.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Shipment Tracking</h3>
+        <p>
+          Keep shipment status and location
+          information organized.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Reports</h3>
+        <p>
+          Access organized operational information
+          and business reports.
+        </p>
+      </article>
+
+    </div>
+
+    <div style="margin-top:30px">
+      <a class="btn" href="logipro.html">View CHIPXI LOGIPRO</a>
+    </div>
+
+  </div>
 </section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Contact CHIPXI TECHNOLOGIES</h2>
+      <p>
+        For product information, software enquiries
+        and business communication.
+      </p>
+    </div>
+
+    <div class="contact-details">
+      <h3>CHIPXI TECHNOLOGIES</h3>
+
+      <p>Official Email</p>
+
+      <p>
+        <a href="mailto:chipxitechnologies21@gmail.com">
+          chipxitechnologies21@gmail.com
+        </a>
+      </p>
+
+      <a class="btn" href="mailto:chipxitechnologies21@gmail.com">
+        Email Us
+      </a>
+    </div>
+
+  </div>
+</section>
+
 </main>
 
-
+<!-- FOOTER -->
 <footer>
-<p>© 2026 CHIPXI TECHNOLOGIES. All rights reserved.</p>
-<p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
-<p>Powered by CHIPXI TECHNOLOGY CO.</p>
+  <strong>CHIPXI TECHNOLOGIES</strong>
+  <p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
+  <p>© 2026 CHIPXI TECHNOLOGIES. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
