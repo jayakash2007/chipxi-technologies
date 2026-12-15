@@ -1,184 +1,363 @@
-
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CHIPXI LOGIPRO - Warehouse and Logistics Management Software">
 <title>CHIPXI LOGIPRO | Warehouse Management</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;color:#263445;line-height:1.7}
-header{padding:15px 7%;border-bottom:1px solid #e5eaf0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
-header img{width:65px;height:65px;object-fit:contain}
-header a{color:#17365d;text-decoration:none;font-weight:bold}
-.hero{text-align:center;background:#f3f7fb;padding:80px 7%}
-.hero img{width:180px;height:150px;object-fit:contain}
-h1,h2{color:#17365d}
-.hero h1{font-size:clamp(32px,5vw,50px)}
-.hero p{color:#65758a;max-width:700px;margin:15px auto}
-section{padding:65px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{border:1px solid #e2e9f0;border-radius:9px;padding:25px;box-shadow:0 5px 18px #142d460d}
-.card h3{color:#087bb5;margin-bottom:10px}
-.card p{color:#687789}
-.light{background:#f7f9fc}
-.btn{display:inline-block;background:#173f68;color:white;text-decoration:none;padding:12px 24px;border-radius:5px;margin-top:20px}
-footer{text-align:center;background:#17365d;color:white;padding:25px}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    padding: 15px 7%;
+    border-bottom: 1px solid #e5eaf0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+header a {
+    color: #17365d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    background: #f3f7fb;
+    padding: 80px 7%;
+}
+
+.hero img {
+    width: 180px;
+    height: 150px;
+    object-fit: contain;
+}
+
+h1, h2 {
+    color: #17365d;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 50px);
+}
+
+.hero p {
+    color: #65758a;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #e2e9f0;
+    border-radius: 9px;
+    padding: 25px;
+    box-shadow: 0 5px 18px #142d460d;
+}
+
+.card h3 {
+    color: #087bb5;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #687789;
+}
+
+.light {
+    background: #f7f9fc;
+}
+
+.btn {
+    display: inline-block;
+    background: #173f68;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #087bb5;
+}
+
+/* Contact section */
+.contact {
+    text-align: center;
+}
+
+/* Downloads section */
+.downloads-section {
+    padding: 65px 20px;
+    background: #f4f7fc;
+    text-align: center;
+}
+
+.downloads-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.downloads-container h2 {
+    color: #102b50;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.download-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.download-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    width: 300px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.download-card h3 {
+    color: #123c70;
+    margin-bottom: 10px;
+}
+
+.download-card p {
+    color: #687789;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 22px;
+    background: #1264c5;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.download-btn:hover {
+    background: #0b4389;
+}
+
+.download-note {
+    margin-top: 25px;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 55px 6%;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .downloads-container h2 {
+        font-size: 27px;
+    }
+
+    .download-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
 </style>
 </head>
+
 <body>
+
+<!-- HEADER -->
 <header>
-<a href="index.html">← CHIPXI TECHNOLOGIES</a>
-<img src="chipxi_logipro_logo.jpg" alt="CHIPXI LOGIPRO logo">
+    <a href="index.html">← CHIPXI TECHNOLOGIES</a>
+    <img src="chipxi_logipro_logo.jpg" alt="CHIPXI LOGIPRO Logo">
 </header>
 
+<!-- HERO -->
 <section class="hero">
-<img src="chipxi_logipro_logo.jpg" alt="CHIPXI LOGIPRO">
-<h1>CHIPXI LOGIPRO</h1>
-<p>Warehouse and Logistics Management Software</p>
-<p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
-<a class="btn" href="mailto:chipxitechnologies21@gmail.com">Product Enquiry</a>
+    <img src="chipxi_logipro_logo.jpg" alt="CHIPXI LOGIPRO">
+    <h1>CHIPXI LOGIPRO</h1>
+    <p>Warehouse and Logistics Management Software</p>
+    <p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
+
+    <a class="btn" href="mailto:chipxitechnologies21@gmail.com">
+        Product Enquiry
+    </a>
 </section>
 
+<!-- FEATURES -->
 <section>
-<div class="heading">
-<h2>Manage Operations in One Place</h2>
-<p>Organize important warehouse and logistics information.</p>
-</div>
-<div class="grid">
-<div class="card"><h3>Inventory Management</h3><p>Maintain inventory records, quantities and stock information.</p></div>
-<div class="card"><h3>Container Management</h3><p>Organize container records, status and associated details.</p></div>
-<div class="card"><h3>Truck Management</h3><p>Maintain vehicle and transport information.</p></div>
-<div class="card"><h3>Client Management</h3><p>Organize customer and company records.</p></div>
-<div class="card"><h3>Shipment Tracking</h3><p>View shipment status, origin, current location and destination.</p></div>
-<div class="card"><h3>Reports</h3><p>Access operational information and business reports.</p></div>
-</div>
+    <div class="heading">
+        <h2>Manage Operations in One Place</h2>
+        <p>Organize important warehouse and logistics information.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Inventory Management</h3>
+            <p>Maintain inventory records, quantities and stock information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Container Management</h3>
+            <p>Organize container records, status and associated details.</p>
+        </div>
+
+        <div class="card">
+            <h3>Truck Management</h3>
+            <p>Maintain vehicle and transport information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Client Management</h3>
+            <p>Organize customer and company records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Shipment Tracking</h3>
+            <p>View shipment status, origin, current location and destination.</p>
+        </div>
+
+        <div class="card">
+            <h3>Reports</h3>
+            <p>Access operational information and business reports.</p>
+        </div>
+    </div>
 </section>
 
+<!-- ABOUT -->
 <section class="light">
-<div class="heading">
-<h2>Designed for Organized Operations</h2>
-<p>Bring essential warehouse and logistics records together in one application.</p>
-</div>
-<p style="text-align:center;color:#687789;max-width:800px;margin:auto">
-CHIPXI LOGIPRO is designed to support warehouse workflows
-with organized records for inventory, containers, vehicles,
-clients and shipment tracking.
-</p>
-</section>
+    <div class="heading">
+        <h2>Designed for Organized Operations</h2>
+        <p>Bring essential warehouse and logistics records together in one application.</p>
+    </div>
 
-<section style="text-align:center">
-<h2>Interested in CHIPXI LOGIPRO?</h2>
-<p>Contact CHIPXI TECHNOLOGIES for product information.</p>
-<a class="btn" href="mailto:chipxitechnologies21@gmail.com">Contact Us</a>
-</section>
-
-<footer>
-<p>© 2026 CHIPXI TECHNOLOGIES. All rights reserved.</p>
-<p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
-</footer>
-  
-<section id="downloads" class="downloads-section">
-  <div class="downloads-container">
-    <h2>Download CHIPXI LOGIPRO</h2>
-    <p>
-      Choose your platform and get started with
-      CHIPXI LOGIPRO.
+    <p style="text-align:center;color:#687789;max-width:800px;margin:auto">
+        CHIPXI LOGIPRO is designed to support warehouse workflows
+        with organized records for inventory, containers, vehicles,
+        clients and shipment tracking.
     </p>
+</section>
 
-    <div class="download-cards">
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Interested in CHIPXI LOGIPRO?</h2>
+    <p>Contact CHIPXI TECHNOLOGIES for product information.</p>
 
-      <!-- Windows EXE -->
-      <div class="download-card">
-        <h3>Windows Application</h3>
-        <p>For Windows 10 and Windows 11 computers.</p>
-        <a
-          href="downloads/CHIPXI_LOGIPRO-Windows.exe"
-          class="download-btn"
-          download>
-          Download for Windows
-        </a>
-      </div>
+    <a class="btn" href="mailto:chipxitechnologies21@gmail.com">
+        Contact Us
+    </a>
+</section>
 
-      <!-- Android APK -->
-      <div class="download-card">
-        <h3>Android Application</h3>
-        <p>Android preview version for mobile devices.</p>
-        <a
-          href="downloads/CHIPXI_LOGIPRO-Android-Preview.apk"
-          class="download-btn"
-          download>
-          Download for Android
-        </a>
-      </div>
+<!-- DOWNLOADS -->
+<section id="downloads" class="downloads-section">
+    <div class="downloads-container">
+
+        <h2>Download CHIPXI LOGIPRO</h2>
+
+        <p>
+            Choose your platform and get started with
+            CHIPXI LOGIPRO.
+        </p>
+
+        <div class="download-cards">
+
+            <!-- WINDOWS -->
+            <div class="download-card">
+                <h3>Windows Application</h3>
+
+                <p>
+                    For Windows 10 and Windows 11 computers.
+                </p>
+
+                <a
+                    href="https://github.com/jayakash2007/chipxi-technologies/releases/download/v1.0.0-preview/CHIPXI_LOGIPRO-Windows.zip"
+                    class="download-btn">
+                    Download for Windows
+                </a>
+            </div>
+
+            <!-- ANDROID -->
+            <div class="download-card">
+                <h3>Android Application</h3>
+
+                <p>
+                    Android preview version for mobile devices.
+                </p>
+
+                <a
+                    href="https://github.com/jayakash2007/chipxi-technologies/releases/download/v1.0.0-preview/CHIPXI_LOGIPRO-Android-Preview.apk"
+                    class="download-btn">
+                    Download for Android
+                </a>
+            </div>
+
+        </div>
+
+        <p class="download-note">
+            Android download is currently a preview/testing version.
+        </p>
 
     </div>
-    <p class="download-note">
-      Android download is currently a preview/testing version.
-    </p>
-  </div>
 </section>
 
-<style>
-.downloads-section {
-  padding: 65px 20px;
-  background: #f4f7fc;
-  text-align: center;
-  font-family: Arial, sans-serif;
-}
-.downloads-container {
-  max-width: 1000px;
-  margin: auto;
-}
-.downloads-container h2 {
-  color: #102b50;
-  font-size: 32px;
-}
-.download-cards {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  flex-wrap: wrap;
-  margin-top: 35px;
-}
-.download-card {
-  background: white;
-  padding: 30px;
-  border-radius: 14px;
-  width: 300px;
-  box-shadow: 0 5px 20px rgba(0,0,0,.08);
-}
-.download-card h3 {
-  color: #123c70;
-}
-.download-btn {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 13px 22px;
-  background: #1264c5;
-  color: white;
-  text-decoration: none;
-  border-radius: 8px;
-  font-weight: bold;
-}
-.download-btn:hover {
-  background: #0b4389;
-}
-.download-note {
-  margin-top: 25px;
-  color: #666;
-  font-size: 13px;
-}
-</style>
-<a href="https://github.com/jayakash2007/chipxi-technologies/releases/download/v1.0.0-preview/CHIPXI_LOGIPRO-Windows.zip"
-   class="download-btn">
-   Download for Windows
-  <a href="https://github.com/jayakash2007/chipxi-technologies/releases/download/v1.0.0-preview/CHIPXI_LOGIPRO-Android-Preview.apk"
-   class="download-btn">
-   Download for Android
-  </a>
-</a>
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 CHIPXI TECHNOLOGIES. All rights reserved.</p>
+    <p>SMARTER TECHNOLOGIES. BRIGHTER FUTURE.</p>
+</footer>
+
 </body>
 </html>
+```
